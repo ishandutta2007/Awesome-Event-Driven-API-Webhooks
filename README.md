@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Event-Driven-API-Webhooks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Event-Driven-API-Webhooks?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Event-Driven-API-Webhooks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Event-Driven-API-Webhooks?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -54,7 +54,7 @@ The broader **API Management & Event-Driven Integration market** is valued at ro
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="n8n stars"/></a>  
   Self-hostable visual workflow automation platform offering instant webhook triggers, payload transformations, conditional routing, and 400+ pre-built SaaS API integrations.
