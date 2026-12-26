@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Webhooks & Event Destinations](https://stripe.com)**  
-
-  Industry-benchmark API webhook delivery infrastructure featuring signed event payloads, automatic exponential retries, versioned event schemas, and direct Amazon EventBridge destinations.
-
-
-
-- **[Svix](https://svix.com)**  
-
-  Enterprise-grade Webhooks-as-a-Service platform enabling SaaS companies to send reliable outbound webhooks with automatic retries, HMAC signatures, an embeddable customer consumer portal, and delivery logs.
-
-
-
-- **[Hookdeck](https://hookdeck.com)**  
-
-  Event gateway and asynchronous message queue for incoming and outgoing webhooks offering rate-limit throttling, payload filtering/transformations, automatic retries, and dead-letter recovery.
-
-
-
-- **[Convoy Cloud](https://getconvoy.io)**  
-
-  Cloud-native webhooks gateway engineered for high-volume bidirectional webhook ingestion and fan-out delivery with static egress IPs, circuit breaking, and role-based portal access.
-
-
-
-- **[Webhook.site](https://webhook.site)**  
-
-  Instant cloud HTTP request inspector, email catcher, and custom webhook workflow builder for testing, transforming, and forwarding payloads in real time.
-
-
-
-- **[Pipedream](https://pipedream.com)**  
-
-  Developer-first event-driven integration platform uniting instant webhook triggers, managed OAuth across 2,000+ APIs, and serverless Node.js/Python code execution.
-
-
-
-- **[Zapier](https://zapier.com)**  
-
-  Ubiquitous no-code event automation platform connecting webhooks and 7,000+ SaaS applications with multi-step filters, formatters, and conditional paths.
-
-
-
-- **[Inngest Cloud](https://inngest.com)**  
-
-  Event-driven durable workflow and queue platform allowing developers to build reliable multi-step background functions, fan-out reactions, and rate-limited webhook handlers in TypeScript and Python.
-
-
-
-- **[Amazon EventBridge](https://amazon.com)**  
-
-  Serverless event bus connecting SaaS partner webhooks, AWS services, and custom microservices with content-based JSON rule filtering, schema registry, and event replay.
-
-
-
-- **[ngrok](https://ngrok.com)**  
-
-  Developer-favorite unified ingress and webhook tunneling platform exposing local development servers to public HTTPS endpoints with traffic inspection, replay, and OAuth/webhook signature verification.
+| Product | Description | Pricing (Starting Tier) | Free Tier Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon EventBridge](https://amazon.com)** | Serverless event bus connecting SaaS partner webhooks, AWS services, and custom microservices with content-based JSON rule filtering, schema registry, and event replay. | $1.00 / 1M custom/partner events published; Pipes from $0.40 / 1M requests | 14M Scheduler invocations/mo & 5M Schema Discovery events/mo free forever (custom/partner buses billed per event) | ~$184B ARR / >$1T standalone est. valuation (AWS) |
+| **[Stripe Webhooks & Event Destinations](https://stripe.com)** | Industry-benchmark API webhook delivery infrastructure featuring signed event payloads, automatic exponential retries, versioned event schemas, and direct Amazon EventBridge destinations. | $0 platform fee for webhooks/Event Destinations (included with standard 2.9% + $0.30/tx processing) | Unlimited webhook & EventBridge deliveries free forever (no separate webhook cap) | ~$50B–$70B+ valuation |
+| **[Zapier](https://zapier.com)** | Ubiquitous no-code event automation platform connecting webhooks and 7,000+ SaaS applications with multi-step filters, formatters, and conditional paths. | $19.99/mo billed annually ($29.99/mo monthly) for 750 tasks/mo (Professional) | 100 tasks/mo free forever (2-step Zaps only, 15-min polling) | $5B valuation (~$310M ARR) |
+| **[ngrok](https://ngrok.com)** | Developer-favorite unified ingress and webhook tunneling platform exposing local development servers to public HTTPS endpoints with traffic inspection, replay, and OAuth/webhook signature verification. | $8/mo billed annually ($10/mo monthly) for 100,000 HTTP requests & 5 GB transfer (Hobbyist) | 20,000 HTTP requests/mo, 1 GB transfer/mo, 5,000 TCP connections/mo, 3 online endpoints free forever | ~$130M–$190M+ est. valuation (~$25M–$30M+ ARR) |
+| **[Pipedream](https://pipedream.com)** | Developer-first event-driven integration platform uniting instant webhook triggers, managed OAuth across 2,000+ APIs, and serverless Node.js/Python code execution. | $99/mo billed annually ($150/mo monthly) for 10,000 credits/mo & 100 external users (Startup) | Up to 10 external users & 750s daily test runtime free forever (dev/test only, no production) | ~$100M–$250M est. valuation (~$3.1M–$3.5M ARR) |
+| **[Inngest Cloud](https://inngest.com)** | Event-driven durable workflow and queue platform allowing developers to build reliable multi-step background functions, fan-out reactions, and rate-limited webhook handlers in TypeScript and Python. | $99/mo (Pro) for millions of executions & higher concurrency | 50,000 executions/mo, 500,000 events/mo, 5 concurrent steps, 5 seats, 24h log retention free forever | ~$84M valuation (~$1M–$2.5M ARR) |
+| **[Svix](https://svix.com)** | Enterprise-grade Webhooks-as-a-Service platform enabling SaaS companies to send reliable outbound webhooks with automatic retries, HMAC signatures, an embeddable customer consumer portal, and delivery logs. | $20/mo (Basic) with 99.9% SLA & pay-as-you-go overages | 50,000 messages/mo, 50 messages/sec, 7-day payload retention free forever | ~$52M+ implied valuation (~$3.4M–$5M ARR) |
+| **[Hookdeck](https://hookdeck.com)** | Event gateway and asynchronous message queue for incoming and outgoing webhooks offering rate-limit throttling, payload filtering/transformations, automatic retries, and dead-letter recovery. | $39/mo (Team) + metered usage (~$3.00 per 100k events) | 10,000 events/mo free forever (Event Gateway); 50,000 events/mo free forever (Outpost) | ~$2.4M seed / ~$278K–$880K est. ARR |
+| **[Webhook.site](https://webhook.site)** | Instant cloud HTTP request inspector, email catcher, and custom webhook workflow builder for testing, transforming, and forwarding payloads in real time. | $9/mo ($90/yr) for 1 permanent URL, 20 temp URLs & 1,000 request history (Basic) | 50 requests per temporary URL, 7-day data expiry free forever | ~$1M est. valuation (~$240K ARR) |
+| **[Convoy Cloud](https://getconvoy.io)** | Cloud-native webhooks gateway engineered for high-volume bidirectional webhook ingestion and fan-out delivery with static egress IPs, circuit breaking, and role-based portal access. | $99/mo (Pro, up to 25 events/sec) | 14-day free trial on Convoy Cloud (no permanent cloud free tier; self-hosted Community Edition is free forever) | ~$973K seed funding (private/undisclosed ARR) |
 
 
 
